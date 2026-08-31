@@ -1,0 +1,22 @@
+h1 {
+    color: #2C3E50; /* Azul Escuro */
+    font-family: Arial, sans-serif;
+}
+
+/* Cor do Primeiro Parágrafo */
+.paragrafo-um {
+    color: #27AE60; /* Verde */
+    font-family: Arial, sans-serif;
+}
+
+/* Cor do Segundo Parágrafo */
+.paragrafo-dois {
+    color: #D35400; /* Laranja */
+    font-family: Arial, sans-serif;
+}
+
+/* Cor do Terceiro Parágrafo */
+.paragrafo-tres {
+    color: #8E44AD; /* Roxo */
+    font-family: Arial, sans-serif;
+}
